@@ -10,6 +10,7 @@ local known_archs = {
 	[        "R4" ] = require("tptasm.archs.r4"       ),
 	[ "Armatoste" ] = require("tptasm.archs.armatoste"),
 	[      "BSAC" ] = require("tptasm.archs.bsac"     ),
+	[ "IOP97108B" ] = require("tptasm.archs.iop97108b"),
 }
 local function get_description(architecture_name)
 	return known_archs[architecture_name]
@@ -28,6 +29,7 @@ local known_models_to_archs = {
 	[   "R216K8B" ] = "R2",        -- * "R216K8B" by LBPHacker, id:2342633
 	[ "Armatoste" ] = "Armatoste", -- * yet unreleased architecture by DanielUbTb
 	[   "BSAC304" ] = "BSAC",      -- * "CL304: Jump" by Isidor10, id:3361819
+	[ "IOP97108B" ] = "IOP97108B", -- * "8-Bit Computer" by iop9710, id:3459802
 }
 for core_count = 1, 99 do
 	for memory_rows = 1, 64 do

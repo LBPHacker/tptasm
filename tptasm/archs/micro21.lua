@@ -161,7 +161,7 @@ function mnemonic_desc.emit(mnemonic_token, parameters)
 			local value = operand.value
 			if value >= 0x100 then
 				value = value % 0x100
-				operands[ix].token:blamef(printf.warn, "number truncated to 8 bits")
+				operands[slot].token:blamef(printf.warn, "number truncated to 8 bits")
 			end
 			final_code:merge(value, 0)
 		elseif operand.type == "reg" then

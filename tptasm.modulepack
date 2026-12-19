@@ -12,6 +12,7 @@ tptasm.archs.r2
 tptasm.archs.r3
 tptasm.archs.r4
 tptasm.archs.bsac
+tptasm.archs.iop97108b
 tptasm.config
 tptasm.detect
 tptasm.emit
